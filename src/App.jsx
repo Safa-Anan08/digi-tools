@@ -33,6 +33,19 @@ function App() {
     <>
       <Navbar cartCount={cart.length} />
       <Banner />
+      <Stats />
+     
+           <div className="text-center my-6">
+             <button onClick={() => setView("products")} className="btn mx-2">Products</button>
+             <button onClick={() => setView("cart")} className="btn mx-2">Cart ({cart.length})</button>
+           </div>
+     
+           {view === "products" ? (
+             <Products addToCart={addToCart} />
+           ) : (
+             <Cart cart={cart} removeFromCart={removeFromCart} checkout={checkout} />
+           )}
+      
       
       <ToastContainer />
     </>

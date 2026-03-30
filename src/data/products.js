@@ -1,3 +1,8 @@
+import designImg from "../assets/icons/design-tool.png";
+import operationImg from "../assets/icons/operation.png";
+import portfolioImg from "../assets/icons/portfolio.png";
+import socialImg from "../assets/icons/social-media.png";
+import writingImg from "../assets/icons/writing.png";
 export const products = [
   {
     id: 1,
@@ -8,7 +13,8 @@ export const products = [
     tag: "Popular",
     tagType: "popular",
     features: ["Unlimited AI generations", "Grammar checker", "50+ templates"],
-    icon: "📝"
+    icon: designImg,
+  
   },
   {
     id: 2,
@@ -19,7 +25,7 @@ export const products = [
     tag: "Best Seller",
     tagType: "best",
     features: ["2000+ templates", "Commercial license", "Monthly updates"],
-    icon: "🎨"
+    icon: operationImg,
   },
   {
     id: 3,
@@ -30,7 +36,7 @@ export const products = [
     tag: "New",
     tagType: "new",
     features: ["1M+ assets", "No attribution", "Commercial use"],
-    icon: "📷"
+    icon: portfolioImg,
   },
   {
     id: 4,
@@ -41,7 +47,7 @@ export const products = [
     tag: "Popular",
     tagType: "popular",
     features: ["50+ automations", "API access", "Integrations"],
-    icon: "⚙️"
+    icon: socialImg,
   },
   {
     id: 5,
@@ -52,7 +58,7 @@ export const products = [
     tag: "New",
     tagType: "new",
     features: ["100+ templates", "PDF export", "ATS optimization"],
-    icon: "📄"
+    icon: writingImg,
   },
   {
     id: 6,
@@ -63,6 +69,6 @@ export const products = [
     tag: "Best Seller",
     tagType: "best",
     features: ["Post scheduler", "Analytics", "Templates"],
-    icon: "📱"
+    icon: designImg,
   }
 ];

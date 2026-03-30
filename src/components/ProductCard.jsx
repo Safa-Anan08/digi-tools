@@ -1,8 +1,9 @@
 const ProductCard = ({ product, addToCart }) => {
   return (
     <div className="bg-white rounded-xl shadow-md p-5 hover:shadow-lg transition">
-
+ <img src={product.icon} className="w-10 h-10" />
       <div className="flex justify-between items-center">
+       
         <h2 className="font-bold text-lg">{product.name}</h2>
         <span className="text-xs bg-purple-100 text-purple-600 px-2 py-1 rounded">
           {product.tag}

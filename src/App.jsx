@@ -2,8 +2,8 @@ import { useState } from "react";
 import Navbar from "./components/Navbar";
 import Banner from "./components/Banner";
 import Stats from "./components/Stats";
+import Products from "./components/Products";
 import Cart from "./components/Cart";
-
 import Product_cart from "./components/product-cart"
 import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
@@ -56,6 +56,15 @@ function App() {
   </div>
 </div>
        
+       
+      {view === "products" ? (
+        <Products addToCart={addToCart} />
+      ) : (
+        <Cart cart={cart} removeFromCart={removeFromCart} checkout={checkout} />
+      )}
+
+
+
       <ToastContainer />
     </>
   );

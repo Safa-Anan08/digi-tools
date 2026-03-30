@@ -2,11 +2,9 @@ import { useState } from "react";
 import Navbar from "./components/Navbar";
 import Banner from "./components/Banner";
 import Stats from "./components/Stats";
-import Products from "./components/Products";
 import Cart from "./components/Cart";
-import Steps from "./components/Steps";
-import Pricing from "./components/Pricing";
-import Footer from "./components/Footer";
+
+import Product_cart from "./components/product-cart"
 import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 
@@ -34,19 +32,30 @@ function App() {
       <Navbar cartCount={cart.length} />
       <Banner />
       <Stats />
-     
-           <div className="text-center my-6">
-             <button onClick={() => setView("products")} className="btn mx-2">Products</button>
-             <button onClick={() => setView("cart")} className="btn mx-2">Cart ({cart.length})</button>
-           </div>
-     
-           {view === "products" ? (
-             <Products addToCart={addToCart} />
-           ) : (
-             <Cart cart={cart} removeFromCart={removeFromCart} checkout={checkout} />
-           )}
-      
-      
+      <Product_cart/>
+      <div className="flex justify-center my-6">
+        <div className="relative flex bg-gray-200 rounded-full p-1 w-60">
+
+       <div
+      className={`absolute top-1 bottom-1 w-1/2 rounded-full bg-purple-600 transition-all duration-300 ${
+        view === "products" ? "left-1" : "left-1/2" }`}></div>
+
+    <button
+      onClick={() => setView("products")}
+      className={`relative z-10 w-1/2 text-center py-2 rounded-full ${
+        view === "products" ? "text-white" : "text-black"
+      }`}  >   Products </button>
+
+    <button
+      onClick={() => setView("cart")}
+      className={`relative z-10 w-1/2 text-center py-2 rounded-full ${
+        view === "cart" ? "text-white" : "text-black"
+      }`} >Cart ({cart.length})
+    </button>
+
+  </div>
+</div>
+       
       <ToastContainer />
     </>
   );

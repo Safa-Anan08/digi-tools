@@ -1,15 +1,39 @@
-const ProductCard = ({ product, addToCart }) => {
-  return (
-    <div className="bg-white rounded-xl shadow-md p-5 hover:shadow-lg transition">
- <img src={product.icon} className="w-10 h-10" />
-      <div className="flex justify-between items-center">
-       
-        <h2 className="font-bold text-lg">{product.name}</h2>
-        <span className="text-xs bg-purple-100 text-purple-600 px-2 py-1 rounded">
-          {product.tag}
-        </span>
-      </div>
+import { useState } from "react";
+const getTagStyle = (type) => {
+  switch (type) {
+    case "new":
+      return "bg-green-100 text-green-600";
+    case "best":
+      return "bg-yellow-100 text-yellow-700";
+    case "popular":
+      return "bg-purple-100 text-purple-600";
+    default:
+      return "bg-gray-100 text-gray-600";
+  }
+};
 
+const ProductCard = ({ product, addToCart }) => {
+    const [added, setAdded] = useState(false);
+
+  const handleAdd = () => {
+    addToCart(product);
+    setAdded(true);
+  };
+  return (
+    <div className="relative bg-white rounded-xl shadow-md p-5 hover:shadow-lg transition">
+      <div className="flex justify-between items-center mb-5">
+          <div className="w-15 h-15  flex items-center justify-center rounded-full border-gray-300 border-1 bg-white text-2xl">
+              <img src={product.icon} className="w-10 h-10" />
+            </div>
+      
+  
+      </div>
+        <span
+        className={`absolute top-4 right-4 text-xs px-3 py-1 rounded-full font-medium ${getTagStyle(product.tagType)}`}
+      >
+        {product.tag}
+      </span>
+      <h2 className="font-bold text-lg">{product.name}</h2>
       <p className="text-gray-500 text-sm mt-2">
         {product.description}
       </p>
@@ -19,18 +43,19 @@ const ProductCard = ({ product, addToCart }) => {
         <span className="text-sm text-gray-400">/{product.period}</span>
       </h3>
 
-      <ul className="mt-3 space-y-1 text-sm">
+      <ul className="mt-3 space-y-1 text-sm text-gray-400">
         {product.features.map((f, i) => (
           <li key={i}>✔ {f}</li>
         ))}
       </ul>
-
       <button
-        onClick={() => addToCart(product)}
-        className="mt-4 w-full bg-gradient-to-r from-purple-600 to-pink-500 text-white py-2 rounded-full"
-      >
-        Buy Now
-      </button>
+      onClick={handleAdd}
+      className={`mt-4 w-full py-2 rounded-full text-white ${
+        added
+          ? "bg-green-500"
+          : "bg-purple-600"}`}>
+      {added ? "Added to Cart" : "Buy Now"}
+       </button>
     </div>
   );
 };

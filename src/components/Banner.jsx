@@ -7,12 +7,12 @@ const Banner = () => {
       
       <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-2 items-center gap-12">
         
-        {/* LEFT TEXT */}
         <div className="max-w-xl">
-          
-          <span className="bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-sm">
-            New AI-Powered Tools Available
-          </span>
+        
+          <span className="inline-flex items-center gap-2 bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-sm cursor-pointer group"> 
+           <span className="w-2 h-2 rounded-full bg-purple-600 group-hover:bg-pink-500 transition"></span> New AI-Powered Tools Available
+           </span>
+           
 
           <h1 className="text-4xl md:text-5xl font-bold mt-4 leading-tight">
             Supercharge Your <br /> <span  className="text-4xl md:text-5xl font-bold text-purple-600">Digital Workflow </span>
@@ -37,7 +37,6 @@ const Banner = () => {
           </div>
         </div>
 
-        {/* RIGHT IMAGE */}
         <div className="flex justify-end">
           <img
             src={bannerImg}

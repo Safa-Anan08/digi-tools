@@ -31,19 +31,19 @@ const Steps = () => {
       <p className="text-gray-500 mt-2">
         Start using premium digital tools in minutes, not hours.
       </p>
-
-      <div className="grid md:grid-cols-3 gap-6 mt-12 px-6 md:px-16">
+       <div className="py-16 bg-gray-100 ">
+      <div className="max-w-7xl mx-auto px-6 mt-12 grid md:grid-cols-3 gap-6">
         {steps.map((step) => (
           <div
             key={step.id}
             className="relative bg-white border-0 rounded-xl p-8 shadow-sm hover:shadow-md transition"
           >
-            {/* Step Number */}
+
             <span className="absolute top-4 right-4 text-xs bg-purple-600 text-purple-100 px-2 py-1 rounded-full">
               {step.id}
             </span>
 
-            {/* Icon */}
+  
             <div className="w-20 h-20 mx-auto flex items-center justify-center rounded-full bg-purple-100 text-2xl">
               {step.icon}
             </div>
@@ -57,6 +57,7 @@ const Steps = () => {
             </p>
           </div>
         ))}
+      </div>
       </div>
     </div>
   );

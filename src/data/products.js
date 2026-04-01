@@ -23,7 +23,7 @@ export const products = [
     price: 49,
     period: "one-time",
     tag: "Best Seller",
-    tagType: "best",
+    tagType: "best seller",
     features: ["2000+ templates", "Commercial license", "Monthly updates"],
     icon: operationImg,
   },
@@ -67,7 +67,7 @@ export const products = [
     price: 25,
     period: "monthly",
     tag: "Best Seller",
-    tagType: "best",
+    tagType: "best seller",
     features: ["Post scheduler", "Analytics", "Templates"],
     icon: designImg,
   }

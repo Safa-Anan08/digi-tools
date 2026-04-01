@@ -1,6 +1,6 @@
 const Stats = () => {
   return (
-    <div className="bg-gradient-to-r from-purple-600 to-pink-500 text-white py-10">
+    <div className="bg-purple-600 text-white py-10">
       <div className="grid grid-cols-3 text-center">
         <div>
           <h2 className="text-3xl font-bold">50K+</h2>

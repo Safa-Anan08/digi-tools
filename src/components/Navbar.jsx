@@ -14,9 +14,13 @@ const Navbar = ({ cartCount }) => {
       </ul>
 
       <div className="flex items-center gap-4">
-        <span className="flex items-center gap-1 cursor-pointer">
-            <img src={cartImg} className="w-6 h-6" />{cartCount} 
+        <span className=" relative flex items-center gap-1 cursor-pointer">
+            <img src={cartImg} className=" w-6 h-6" />
+             <span className="absolute -top-3 left-1/2 -translate-x-1/15  bg-red-500 text-white font-bold text-sm w-5 h-5 rounded-full flex items-center justify-center">
+            {cartCount} 
+          </span>
         </span>
+
         <span>Login</span>
         <button className="bg-purple-600 text-white px-4 py-2 rounded-full">
           Get Started

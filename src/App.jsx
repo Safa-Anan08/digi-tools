@@ -4,6 +4,7 @@ import Banner from "./components/Banner";
 import Stats from "./components/Stats";
 import Products from "./components/Products";
 import Cart from "./components/Cart";
+import Steps from "./components/Steps";
 import Product_cart from "./components/product-cart"
 import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
@@ -62,8 +63,7 @@ function App() {
       ) : (
         <Cart cart={cart} removeFromCart={removeFromCart} checkout={checkout} />
       )}
-
-
+      <Steps />
       <ToastContainer />
     </>
   );

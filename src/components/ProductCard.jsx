@@ -1,14 +1,16 @@
 import { useState } from "react";
+import { FaCheck } from "react-icons/fa";
+
 const getTagStyle = (type) => {
   switch (type) {
     case "new":
-      return "bg-green-100 text-green-600";
-    case "best":
-      return "bg-yellow-100 text-yellow-700";
+      return "bg-green-200 text-green-700";
+    case "best seller":
+      return "bg-yellow-200 text-yellow-700";
     case "popular":
-      return "bg-purple-100 text-purple-600";
+      return "bg-purple-200 text-purple-700";
     default:
-      return "bg-gray-100 text-gray-600";
+      return "bg-gray-200 text-gray-600";
   }
 };
 
@@ -28,9 +30,7 @@ const ProductCard = ({ product, addToCart }) => {
       
   
       </div>
-        <span
-        className={`absolute top-4 right-4 text-xs px-3 py-1 rounded-full font-medium ${getTagStyle(product.tagType)}`}
-      >
+        <span className={`absolute top-4 right-4 text-xs px-3 py-1 rounded-full font-medium ${getTagStyle(product.tagType)}`}>
         {product.tag}
       </span>
       <h2 className="font-bold text-lg">{product.name}</h2>
@@ -45,7 +45,7 @@ const ProductCard = ({ product, addToCart }) => {
 
       <ul className="mt-3 space-y-1 text-sm text-gray-400">
         {product.features.map((f, i) => (
-          <li key={i}>✔ {f}</li>
+          <li key={i} className="flex items-center gap-2"><FaCheck className="text-green-500 text-xs" /> {f}</li>
         ))}
       </ul>
       <button

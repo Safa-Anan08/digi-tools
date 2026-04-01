@@ -14,21 +14,29 @@ const Cart = ({ cart, removeFromCart, checkout }) => {
       ) : (
         <>
           {cart.map(item => (
-            <div key={item.id} className="flex justify-between items-center border-b py-3">
-              <span>{item.icon} {item.name}</span>
-              <span>${item.price}</span>
+            <div className="bg-blue-100 py-3 rounded-2xl mb-3 px-5">
+            <div key={item.id} className="  flex justify-between items-center py-3 ">
+              <div className=" flex justify-between items-center gap-5 py-3">
+                 <img src={item.icon} alt={item.name} className="w-6 h-6 object-contain" />
+              <div className="flex flex-col flex  items-start">
+               <div className="flex items-center gap-2">
+     
+              <span>{item.name}</span>
+               </div>
+                   <span>${item.price}</span></div>
+              </div>
+              
               <button onClick={() => removeFromCart(item.id)} className="text-red-500">
                 Remove
               </button>
+
             </div>
+             </div>
           ))}
 
           <h3 className="mt-4 font-bold text-right">Total: ${total}</h3>
 
-          <button
-            onClick={checkout}
-            className="mt-4 w-full bg-gradient-to-r from-purple-600 to-pink-500 text-white py-3 rounded-full"
-          >
+          <button onClick={checkout} className="mt-4 w-full bg-purple-600 text-white py-3 rounded-full">
             Proceed to Checkout
           </button>
         </>

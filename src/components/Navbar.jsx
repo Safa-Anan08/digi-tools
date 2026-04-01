@@ -4,15 +4,12 @@ const Navbar = ({ cartCount }) => {
   return (
     <div className="shadow-sm bg-white">
       
-      {/* SAME CONTAINER AS BANNER */}
       <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
         
-        {/* LEFT */}
         <h1 className="text-xl md:text-2xl font-bold text-purple-600">
           DigiTools
         </h1>
 
-        {/* MIDDLE */}
         <ul className="hidden md:flex gap-6 text-gray-600">
           <li>Products</li>
           <li>Features</li>
@@ -21,10 +18,8 @@ const Navbar = ({ cartCount }) => {
           <li>FAQ</li>
         </ul>
 
-        {/* RIGHT */}
         <div className="flex items-center gap-3 md:gap-4">
           
-          {/* CART */}
           <span className="relative flex items-center cursor-pointer">
             <img src={cartImg} className="w-5 h-5 md:w-6 md:h-6" />
 

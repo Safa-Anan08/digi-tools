@@ -9,24 +9,24 @@ This project allows users to browse products, add them to a cart, and simulate a
 
 ### Navbar
 
- Responsive navbar based on Figma design
- Cart icon with dynamic item count
+ Responsive navbar based on Figma design, 
+ Cart icon with dynamic item count,
  Login & Get Started button
 
 ---
 
 ###  Banner Section
 
- Eye-catching hero section
- Heading, description, CTA buttons
- Interactive badge with hover effect
+ Eye-catching hero section,
+ Heading, description, CTA buttons.
+ Interactive badge with hover effect & 
  Image aligned like Figma design
 
 ---
 
 ### Stats Section
 
- Displays key platform statistics
+ Displays key platform statistics, 
  Clean grid layout
 
 ---
@@ -35,49 +35,46 @@ This project allows users to browse products, add them to a cart, and simulate a
 
  Toggle between:
 
-   Products section
-   Cart section
-  Default view: Products
+  Products section & Cart section.
+  Default view: Products.
 
 ---
 
 ###  Products Section
 
- 6+ products from JSON data
- 3-column responsive layout
+ 6+ products from JSON data, 
+ 3-column responsive layout.
  Each card includes:
 
-   Icon
-   Name & description
-   Price & billing period
-   Features list
-   Buy Now button
+   1. Icon
+   2. Name & description
+   3. Price & billing period
+   4. Features list
+   5. Buy Now button
 
 ---
 
 ###  Cart Functionality
 
- Add products to cart
- Remove individual items
- Dynamic cart count in navbar
- Total price calculation
- Proceed to Checkout
+ Add products to cart,
+ Remove individual items,
+ Dynamic cart count in navbar &
+ Total price calculation.
 
-   Clears cart
-   Shows toast notification
+ * Proceed to Checkout :
+   1. Clears cart
+   2. Shows toast notification
 
 ---
 
 ###  Steps Section
-
-  Get Started in 3 Steps
-  Fully aligned with Figma
+  Fully aligned with Figma.
 
 ---
 
 ###  Pricing Section
 
- Highlighted plans 
+ Highlighted plans .
 
 ---
 
@@ -86,18 +83,18 @@ This project allows users to browse products, add them to a cart, and simulate a
  5-column responsive footer
  Links sections:
 
-   Product
-   Company
-   Resources
-   Social media icons with hover effects
+   Product,
+   Company,
+   Resources &
+   Social media icons with hover effects.
 
 ---
 
 ##  Extra Features
 
- Toast notifications using **React-Toastify**
- Button state change → “Added to Cart”
- Fully responsive design
+ Toast notifications using **React-Toastify** ,
+ Button state change → “Added to Cart” ,
+ Fully responsive design &
  Pixel-aligned layout (Figma matched)
 
 ---
@@ -106,10 +103,9 @@ This project allows users to browse products, add them to a cart, and simulate a
 
 1. React.js
 2. Tailwind CSS
-3. DaisyUI
+3. JSON (for product data)
 4. JavaScript (ES6+)
-5. React-Toastify
-6. JSON (for product data)
+5. React-Toastify 
 
 ---
 
